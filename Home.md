@@ -9,7 +9,7 @@ Como equipo esperamos poder , por un lado, aprender a trabajar como un verdadero
 ## Ceremonias de Scrum:
 
 ### Daily Scrum _23/08/2023_
-Nos reunimos vía Discord. En esta primera ceremonia , a la cual asistimos todo, se estableció en Scrum Master, y el Dev. Team; y acordamos que la tienda sería sobre productos.
+Nos reunimos vía Discord. En esta primera ceremonia , a la cual asistimos todos, se estableció en Scrum Master, y el Dev. Team; y acordamos que la tienda sería sobre productos.
 En la siguiente se establecerá de una lista de opciones qué producto, Nombre de la Tienda.
 
    - [ ] Definimos como Scrum Master a : 
