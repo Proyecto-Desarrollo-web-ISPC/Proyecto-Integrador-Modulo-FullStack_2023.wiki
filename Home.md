@@ -31,7 +31,7 @@ Comenzaremos a establecer el Product Backlog.
 En esta ceremonia realizada vía whatsapp, donde participó todo el equipo se definieron los equipos de trabajo y tareas de cada integrante del equipo.
 (Tareas:quedarán documentadas en los issues )
 
-##Scrum Planning:##
+##Scrum Planning:
 
 ### Product Backlog:
 
