@@ -27,6 +27,10 @@ En la siguiente daily estableceremos las habilidades de cada uno para definir lo
 Comenzaremos a establecer el Product Backlog.
 
 ---------------------------------------------------
+## Historias de Usuarios: 
+Se dejan documentadas en el siguiente link: https://docs.google.com/spreadsheets/d/1Ep0Yu_3BMFWywS6rnKU7X27KwOKkONWE/edit?usp=sharing&ouid=117267004509633987416&rtpof=true&sd=true
+
+---------------------------------------------------
 ### Daily Scrum _25/08/2023_
 En esta ceremonia realizada vía whatsapp, donde participó todo el equipo se definieron los equipos de trabajo y tareas de cada integrante del equipo.
 (Tareas:quedarán documentadas en los issues )
@@ -69,9 +73,6 @@ En esta ceremonia realizada vía whatsapp, donde participó todo el equipo se de
    - Notificaciones de inventario bajo.
 
 
----------------------------------------------------
-## Historias de Usuarios: 
-Se dejan documentadas en el siguiente link: 
 
 
 
