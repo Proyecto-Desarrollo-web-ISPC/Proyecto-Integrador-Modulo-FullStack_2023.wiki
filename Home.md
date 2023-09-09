@@ -1,4 +1,4 @@
-### Bienvenido a la **Wiki** 
+### Bienvenido a la **Wiki** del
 # <center>Proyecto Integrador Módulo FullStack 2023</center>
 ## Equipo DevTeamCba
 
