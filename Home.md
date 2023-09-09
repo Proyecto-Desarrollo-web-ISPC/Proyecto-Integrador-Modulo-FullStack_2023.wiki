@@ -38,8 +38,9 @@ En esta ceremonia realizada vía whatsapp, donde participó todo el equipo se de
 - [ ] ***Nuestras expectativas del proyecto:*** el aprendizaje, el desarrollo de habilidades nuevas , la puesta en práctica de las que ya tenemos, y también la satisfacción del cliente.
 
 - [ ] ***Definimos la visión de la tienda:***  
-       - [ ]***¿Qué problemas resolverá la tienda?***: la tienda resolverá la necesidad de los fanáticos de fútbol de encontrar y comprar fácilmente remeras retro de campeones mundiales de la FIFA.
-       - [ ]***¿Cuál es el valor principal que ofrecerá a los clientes?***: la tienda ofrecerá a los clientes la oportunidad de revivir la historia del fútbol comprando productos auténticos y de alta calidad.
+   - [ ] ***¿Qué problemas resolverá la tienda?:*** la tienda resolverá la necesidad de los fanáticos de fútbol de encontrar y comprar fácilmente remeras retro de campeones mundiales de la FIFA.
+   - [ ] ***¿Cuál es el valor principal para los clientes:*** La tienda ofrecerá a los clientes la oportunidad de revivir la historia del fútbol mediante productos auténticos y de alta calidad.
+
   
 - [ ] Planteamos algunas funcionalidades, características y requisitos para la tienda en línea:
    - [ ] ***Navegación del sitio:***
