@@ -12,9 +12,10 @@ Como equipo esperamos poder , por un lado, aprender a trabajar como un verdadero
 Nos reunimos vía Discord. En esta primera ceremonia , a la cual asistimos todos, se estableció el Scrum Master, y el Dev. Team; y acordamos que la tienda sería sobre productos.
 En la siguiente se establecerá de una lista de opciones qué producto, Nombre de la Tienda.
 
-   - [x] Definimos como Scrum Master a : 
+- [x] Definimos como Scrum Master a : 
 * Cristian Recabarren 
-   - [x] Mientras el Dev. Team está integrado por  : 
+
+- [x] El Dev. Team está integrado por  : 
 * Lautaro Perna
 * Gastón Rosales
 * Denisse Sabeff
