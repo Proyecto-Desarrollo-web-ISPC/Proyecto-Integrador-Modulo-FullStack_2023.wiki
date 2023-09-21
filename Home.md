@@ -23,7 +23,7 @@ En la siguiente se establecerá de una lista de opciones qué producto, Nombre d
 * Gustavo Toscano
 * Ma. Victoria Urcola
 
-Ex integrantes : 
+             - [x] Ex integrantes : 
 * Abril Sanchez
 * Lucas Torres
 * Javier Sosa
@@ -67,13 +67,14 @@ Se avanza en gral. sobre el diseño.
 
 ---------------------------------------------------
 ### Daily Scrum __03/09/2023__
-Nos reunimos via Whatsapp para conversar sobre el avance del backend.
+Nos reunimos vía Whatsapp para conversar sobre el avance del backend.
 Se plantean propuestas, y se define nueva estética para el front
 
 
+---------------------------------------------------
 ## Scrum Planning:
 
-### Spring Backlog:
+   ### Spring Backlog:
 
 - [ ] ***Nuestras expectativas del proyecto:*** el aprendizaje, el desarrollo de habilidades nuevas , la puesta en práctica de las que ya tenemos, y también la satisfacción del cliente.
 
@@ -110,7 +111,7 @@ Se plantean propuestas, y se define nueva estética para el front
 --------------------------------------------------------------
 
 Se deja documento IEEE830 en el siguiente enlace: 
- []
+ [ ]
 
 
 
