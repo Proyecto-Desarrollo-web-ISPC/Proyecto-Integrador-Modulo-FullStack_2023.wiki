@@ -42,8 +42,9 @@ Nos reunimos vía Whatsapp, donde participamos todos, para definir el producto y
 En la siguiente daily estableceremos las habilidades de cada uno para definir los equipos de trabajo y tareas de cada integrante del equipo.
 Comenzaremos a establecer el Product Backlog.
 
+
 ---------------------------------------------------
-             - [x] ## Historias de Usuarios: 
+             - [x] ##  Historias de Usuarios: 
 Se dejan documentadas en el siguiente link: https://docs.google.com/spreadsheets/d/1Ep0Yu_3BMFWywS6rnKU7X27KwOKkONWE/edit?usp=sharing&ouid=117267004509633987416&rtpof=true&sd=true
 
 ---------------------------------------------------
