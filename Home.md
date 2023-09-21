@@ -42,6 +42,30 @@ Se dejan documentadas en el siguiente link: https://docs.google.com/spreadsheets
 En esta ceremonia realizada vía whatsapp, donde participó todo el equipo se definieron los equipos de trabajo y tareas de cada integrante del equipo.
 (Tareas:quedarán documentadas en los issues )
 
+---------------------------------------------------
+### Daily Scrum __26/08/2023__
+Nos reunimos todos, vía Discord, para compartir lo avanzado hasta el momento.
+Inicio de organización y setup del entorno de trabajo (Cristian, Denisse)
+
+---------------------------------------------------
+### Daily Scrum __28/08/2023__
+Nos reunimos todos vía Discord, compartimos lo avanzado y se asignan nuevas tareas.
+
+---------------------------------------------------
+### Daily Scrum __30/08/2023__
+Nos reunimos vía Whatsapp para plantear algunas cuestiones sobre el desarrollo del proyecto para ponernos de acuerdo sobre las herramientas que se utilizan
+
+---------------------------------------------------
+### Daily Scrum __01/09/2023__
+Nos reunimos vía Discord para compartir lo avanzado y corregir algunas cosas.
+Se avanza en gral. sobre el diseño. 
+
+---------------------------------------------------
+### Daily Scrum __03/09/2023__
+Nos reunimos via Whatsapp para conversar sobre el avance del backend.
+Se plantean propuestas, y se define nueva estética para el front
+
+
 ## Scrum Planning:
 
 ### Spring Backlog:
@@ -52,8 +76,7 @@ En esta ceremonia realizada vía whatsapp, donde participó todo el equipo se de
    - [ ] ***¿Qué problemas resolverá la tienda?:*** la tienda resolverá la necesidad de los fanáticos de fútbol de encontrar y comprar fácilmente remeras retro de campeones mundiales de la FIFA.
    - [ ] ***¿Cuál es el valor principal para los clientes:*** La tienda ofrecerá a los clientes la oportunidad de revivir la historia del fútbol mediante productos auténticos y de alta calidad.
 
-  
-* Planteamos algunas funcionalidades, características y requisitos para la tienda en línea:
+  * Planteamos algunas funcionalidades, características y requisitos para la tienda en línea:
 
 - [ ] **Navegación del sitio:**
    - Menú de navegación claro y fácil de usar.
