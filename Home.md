@@ -27,9 +27,9 @@ En la siguiente se establecerá de una lista de opciones qué producto, Nombre d
 ### Daily Scrum _24/08/2023_
 Nos reunimos vía Whatsapp, donde participamos todos, para definir el producto y el nombre de la tienda.
 ## Definición del Proyecto:
-   - [ ] **Descripción del Proyecto:** Nuestro proyecto es una Tienda de __Remeras Retro__ de los países que han salido campeones en los 
+   - [x] **Descripción del Proyecto:** Nuestro proyecto es una Tienda de __Remeras Retro__ de los países que han salido campeones en los 
            distintos mundiales de fútbol desde sus comienzos hasta el último que se jugó. 
-   - [ ] **Nombre del Proyecto:** Tienda de Campeones - Venta de Remeras Retro de Campeones Mundialistas FIFA
+   - [x] **Nombre del Proyecto:** Tienda de Campeones - Venta de Remeras Retro de Campeones Mundialistas FIFA
 En la siguiente daily estableceremos las habilidades de cada uno para definir los equipos de trabajo y tareas de cada integrante del equipo.
 Comenzaremos a establecer el Product Backlog.
 
@@ -44,7 +44,7 @@ En esta ceremonia realizada vía whatsapp, donde participó todo el equipo se de
 
 ## Scrum Planning:
 
-### Product Backlog:
+### Spring Backlog:
 
 - [ ] ***Nuestras expectativas del proyecto:*** el aprendizaje, el desarrollo de habilidades nuevas , la puesta en práctica de las que ya tenemos, y también la satisfacción del cliente.
 
@@ -79,7 +79,10 @@ En esta ceremonia realizada vía whatsapp, donde participó todo el equipo se de
    - Seguimiento en tiempo real del stock de remeras.
    - Notificaciones de inventario bajo.
 
+--------------------------------------------------------------
 
+Se deja documento IEEE830 en el siguiente enlace: 
+ []
 
 
 
