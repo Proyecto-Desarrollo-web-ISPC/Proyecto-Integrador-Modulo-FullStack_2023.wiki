@@ -72,6 +72,8 @@ Se plantean propuestas, y se define nueva estética para el front
 
 
 ---------------------------------------------------
+---------------------------------------------------
+
 ## Scrum Planning:
 
    ### Spring Backlog:
