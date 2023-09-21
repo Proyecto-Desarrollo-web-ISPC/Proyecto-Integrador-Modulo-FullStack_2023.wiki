@@ -16,13 +16,18 @@ En la siguiente se establecerá de una lista de opciones qué producto, Nombre d
 * Cristian Recabarren 
 
 - [x] El Dev. Team está integrado por  : 
-* Lautaro Perna
+* Lautaro Pena
 * Gastón Rosales
 * Denisse Sabeff
 * Pablo Scarponi
 * Gustavo Toscano
 * Ma. Victoria Urcola
 
+Ex integrantes : 
+* Abril Sanchez
+* Lucas Torres
+* Javier Sosa
+* Joaquín Sosa
 ---------------------------------------------------
 ### Daily Scrum _24/08/2023_
 Nos reunimos vía Whatsapp, donde participamos todos, para definir el producto y el nombre de la tienda.
