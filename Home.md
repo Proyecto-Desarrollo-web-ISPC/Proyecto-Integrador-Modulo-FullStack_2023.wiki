@@ -12,10 +12,11 @@ Como equipo esperamos poder , por un lado, aprender a trabajar como un verdadero
 Nos reunimos vía Discord. En esta primera ceremonia , a la cual asistimos todos, se estableció el Scrum Master, y el Dev. Team; y acordamos que la tienda sería sobre productos.
 En la siguiente se establecerá de una lista de opciones qué producto, Nombre de la Tienda.
 
-- [x] Definimos como Scrum Master a : 
+           - [x] Definimos como Scrum Master a : 
 * Cristian Recabarren 
 
-- [x] El Dev. Team está integrado por  : 
+           
+           - [x] El Dev. Team está integrado por  : 
 * Lautaro Pena
 * Gastón Rosales
 * Denisse Sabeff
@@ -23,11 +24,14 @@ En la siguiente se establecerá de una lista de opciones qué producto, Nombre d
 * Gustavo Toscano
 * Ma. Victoria Urcola
 
+
              - [x] Ex integrantes : 
 * Abril Sanchez
 * Lucas Torres
 * Javier Sosa
 * Joaquín Sosa
+
+
 ---------------------------------------------------
 ### Daily Scrum _24/08/2023_
 Nos reunimos vía Whatsapp, donde participamos todos, para definir el producto y el nombre de la tienda.
@@ -39,7 +43,7 @@ En la siguiente daily estableceremos las habilidades de cada uno para definir lo
 Comenzaremos a establecer el Product Backlog.
 
 ---------------------------------------------------
-## Historias de Usuarios: 
+             - [x] ## Historias de Usuarios: 
 Se dejan documentadas en el siguiente link: https://docs.google.com/spreadsheets/d/1Ep0Yu_3BMFWywS6rnKU7X27KwOKkONWE/edit?usp=sharing&ouid=117267004509633987416&rtpof=true&sd=true
 
 ---------------------------------------------------
@@ -112,10 +116,7 @@ Se plantean propuestas, y se define nueva estética para el front
 
 --------------------------------------------------------------
 
-Se deja documento IEEE830 en el siguiente enlace: 
- [ ]
-
-
+      - [x]### Se deja documento IEEE830 en el siguiente enlace: 
 
 -------------------------------------------------------------------------
 -------------------------------------------------------------------------
