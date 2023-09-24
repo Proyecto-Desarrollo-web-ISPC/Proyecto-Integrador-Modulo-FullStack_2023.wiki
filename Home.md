@@ -126,7 +126,7 @@ Comenzaremos a establecer el Product Backlog.
 ### Daily Scrum __23/09/2023__ 
 - Nos reunimos en Discord para finalizar la subida de los archivos en GitHub desde la rama developer al a rama main y se encontró un conflicto importante, este conflicto se soluciona y se realizó la subida de los archivos correspondientes a la rama main para realizar la entrega del código en la fecha estimada.
 
-### Duración estimada de las dailies: 20-45 minutos
+**Duración estimada de las dailies: 20-45 minutos**
 --------------------------------------------------------------
 
 ### Se deja adjunto el documento correspondiente a los requisitos de las especificaciones de software IEEE830 en el siguiente enlace: 
