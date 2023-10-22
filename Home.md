@@ -30,10 +30,10 @@ Como equipo esperamos poder, por un lado, aprender a trabajar como un verdadero 
 
 ---------------------------------------------------
 ###  Historias de Usuarios: 
-Se dejan documentadas en el siguiente link: https://docs.google.com/spreadsheets/d/1Ep0Yu_3BMFWywS6rnKU7X27KwOKkONWE/edit?usp=sharing&ouid=117267004509633987416&rtpof=true&sd=true
+* Se dejan documentadas en el siguiente link: https://docs.google.com/spreadsheets/d/1Ep0Yu_3BMFWywS6rnKU7X27KwOKkONWE/edit?usp=sharing&ouid=117267004509633987416&rtpof=true&sd=true
 ---------------------------------------------------
 ### Descripción de casos de uso: 
-Se adjunta la descripción de los casos de uso en el siguiente enlace: 
+* Se adjunta la descripción de los casos de uso en el siguiente enlace: 
 https://docs.google.com/document/d/1bfSuL4Z5E7xLRcjYYbXIWXqAp6ZEuea4uWDFK9cgeCw/edit?usp=sharing
 ---------------------------------------------------
 ## Scrum Planning:
