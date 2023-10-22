@@ -132,10 +132,55 @@ Comenzaremos a establecer el Product Backlog.
 
 **Duración estimada de las dailies: 20-45 minutos**
 --------------------------------------------------------------
+### Daily Scrum __01/10/2023__ 
+- Nos reunimos en Discord para conversar sobre la devolución del Sprint 1. Definimos tareas a corregir.
+
+**Duración estimada de las dailies: 20 minutos**
+--------------------------------------------------------------
+### Daily Scrum __09/10/2023__ 
+- Nos reunimos vía discord para hacer un recuento de la consigna del trabajo práctico, y de las tareas pendientes para el sprint nro 2
+**Duración estimada de las dailies: 20 minutos**
+--------------------------------------------------------------
+### Daily Scrum __12/10/2023__ 
+- Nos reunimos vía discord para comentar en el grupo de desarrollo la asignación de tareas.
+**Duración estimada de las dailies: 20 minutos**
+--------------------------------------------------------------
+### Daily Scrum __13/10/2023__ 
+- Se reúnen via Discord Gustavo y Denisse para crear diseño y descripción de caso de uso
+**Duración estimada de las dailies: 20 minutos**
+--------------------------------------------------------------
+### Daily Scrum __14/10/2023__ 
+- Se reúne todo el grupo vía Discord para mostrar avances de tareas de front end, estructuras de html de registro y logIn
+**Duración estimada de las dailies: 20 minutos**
+--------------------------------------------------------------
+### Daily Scrum __15/10/2023__ 
+- Se reúne todo el grupo vía WhatsApp para aprobar la descripción del caso de uso, y aprobar los archivos relacionados al BackEnd con python.
+**Duración estimada de las dailies: 20 minutos**
+--------------------------------------------------------------
+### Daily Scrum __17/10/2023__ 
+- Se reúne todo el grupo vía Discord para aprobar diseños de login, registro y footer
+**Duración estimada de las dailies: 20 minutos**
+--------------------------------------------------------------
+### Daily Scrum __18/10/2023__ 
+- Se reúne el grupo vía Discord para aprobar funcionalidades y validaciones del LogIn, registro y formulario de contacto
+**Duración estimada de las dailies: 25 minutos**
+--------------------------------------------------------------
+### Daily Scrum __20/10/2023__ 
+- Se reúne el grupo, vía Discord, para solucionar inconvenientes con el repositorio
+**Duración estimada de las dailies: 20 minutos**
+--------------------------------------------------------------
+### Daily Scrum __21/10/2023__
+- Se reúne todo el grupo vía Discord para aprobar el diseño del proyecto terminado, culminar la subida al repositorio de las issues asignadas relacionadas al JS.
+**Duración estimada de las dailies: 20-45 minutos**
+--------------------------------------------------------------
+### Daily Scrum __22/10/2023__
+- Se reúne todo el grupo para confirmar el merge de la rama developer a la main
+**Duración estimada de las dailies: 15 minutos**
+--------------------------------------------------------------
 
 ### Se deja adjunto el documento correspondiente a los requisitos de las especificaciones de software IEEE830 en el siguiente enlace: 
 https://docs.google.com/document/d/1ADjU0cV19__TDR5sWrekR9MrIU6JA_ImZ-H1e3Xlths/
-
+-------------------------------------------------------------------------
 -------------------------------------------------------------------------
 
 [![Logo del Equipo](https://github.com/Proyecto-Desarrollo-web-ISPC/Proyecto-Integrador-Modulo-FullStack_2023/blob/main/logoequipo.png)](URL_DEL_SITIO_WEB_DEL_EQUIPO)
